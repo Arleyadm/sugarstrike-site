@@ -1,0 +1,6 @@
+# O rastreador do Google le estes arquivos como texto puro: fim de linha LF,
+# sem BOM, sempre. Se o Windows converter para CRLF, a verificacao falha.
+ads.txt text eol=lf
+app-ads.txt text eol=lf
+robots.txt text eol=lf
+CNAME text eol=lf

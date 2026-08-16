@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sobre — Sugar Strike</title>
+<meta name="description" content="Quem faz o Sugar Strike, como o jogo foi construído e como entrar em contato.">
+<link rel="canonical" href="https://sugarstrike.com.br/sobre.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="barra">
+  <div class="envolucro">
+    <a class="marca" href="./"><span class="sugar">SUGAR</span> <span class="strike">STRIKE</span></a>
+    <nav>
+      <a class="agora" href="jogar/">Jogar agora</a>
+      <a href="privacidade.html">Privacidade</a>
+      <a href="termos.html">Termos</a>
+    </nav>
+  </div>
+</header>
+
+<div class="envolucro texto">
+
+  <h1>Sobre o Sugar Strike</h1>
+
+  <p>
+    O Sugar Strike é um jogo de tiro em primeira pessoa passado numa cidade feita de doces,
+    com visual de desenho animado. Ele roda direto no navegador e também existe como
+    aplicativo Android.
+  </p>
+
+  <h2>Quem faz</h2>
+  <p>
+    Sou <strong>Arley Vieira</strong>, desenvolvedor independente em <strong>Catalão,
+    Goiás</strong>. Publico meus jogos sob o nome <strong>VM Games</strong> — além do Sugar
+    Strike, também o Turbo Race, o Sky Vanguard e o Skate Ramp Rivals, todos reunidos em
+    <a href="https://vmgames.com.br/">vmgames.com.br</a>.
+  </p>
+
+  <h2>Como o jogo foi construído</h2>
+  <p>
+    O Sugar Strike não usa engine de jogo, biblioteca gráfica nem WebGL. O mundo 3D é
+    desenhado por um rasterizador escrito do zero sobre o canvas 2D do navegador: projeção em
+    perspectiva, recorte no plano próximo, descarte de faces traseiras e ordenação por
+    profundidade, tudo em JavaScript.
+  </p>
+  <p>
+    Foi uma escolha de teimosia que acabou virando a identidade do jogo. O traço preto ao redor
+    de cada face — o que dá o ar de desenho animado — sai de graça do jeito como o desenho é
+    feito. E como não existe textura, modelo nem áudio para baixar, o jogo inteiro cabe em
+    poucos arquivos de texto e abre quase na hora, até em conexão ruim.
+  </p>
+  <p>
+    A mesma página é o que roda dentro do aplicativo Android, e as partidas online passam por
+    um servidor de repasse próprio, escrito em Node.
+  </p>
+
+  <h2>Como o jogo se paga</h2>
+  <p>
+    O Sugar Strike é gratuito e sustentado por anúncios do Google — AdSense na versão do site,
+    AdMob no aplicativo — sempre nas telas de menu e <strong>nunca durante a partida</strong>.
+    Não há assinatura, não há venda de vantagem e não há venda de dados. Os detalhes estão na
+    <a href="privacidade.html">política de privacidade</a>.
+  </p>
+
+  <h2>Contato</h2>
+  <p>
+    Achou um problema, tem uma ideia ou quer falar sobre o jogo? Escreva para
+    <a href="mailto:arleyadm@gmail.com">arleyadm@gmail.com</a>. Leio todas as mensagens.
+  </p>
+
+  <a class="voltar" href="./">← Voltar para o Sugar Strike</a>
+
+  <footer class="rodape">
+    <p>
+      <a href="privacidade.html">Privacidade</a> ·
+      <a href="termos.html">Termos de uso</a> ·
+      <a href="https://vmgames.com.br/">Outros jogos da VM Games</a>
+    </p>
+    <p>Sugar Strike — Arley Vieira, Catalão/GO</p>
+  </footer>
+
+</div>
+</body>
+</html>
